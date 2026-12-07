@@ -21,7 +21,7 @@ It was built for English long-form explainer videos voiced by a neural TTS witho
 | [`scripts/voice_tags.py`](scripts/voice_tags.py) | Voice direction for TTS without SSML: `⏸` pause, `{slow}`, `{fast}` → per-clip text, pause and speed. Strips the tags so they are never spoken or scored |
 | [`scripts/cut_snap.py`](scripts/cut_snap.py) | Moves picture cuts out of words into breaths: sentence gap first, then comma, then word boundary. Shots keep a minimum length |
 
-It needs Python 3.9+ and only the standard library. Node.js 18+ is needed only for the optional [avoid-ai-writing-detector](https://www.npmjs.com/package/avoid-ai-writing-detector) signal.
+It needs Python 3.10+ and only the standard library. Node.js 18+ is needed only for the optional [avoid-ai-writing-detector](https://www.npmjs.com/package/avoid-ai-writing-detector) signal.
 
 ## Install
 

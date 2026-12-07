@@ -32,7 +32,7 @@ Pick the one that fits your channel.
 | `package.json` | avoid-ai-writing-detector (MIT), optional: `npm install` in this folder; WARN-only signal |
 | `docs/SCRIPT_FORMAT.md`, `docs/WORK_FORMAT.md` | what the QC reads |
 
-Python 3.9+, standard library only. Node.js 18+ is needed only for the optional detector.
+Python 3.10+, standard library only. Node.js 18+ is needed only for the optional detector.
 
 ## When to run it
 
