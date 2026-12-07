@@ -1,0 +1,9 @@
+{
+  "name": "human-editorial-director",
+  "private": true,
+  "description": "Optional Node.js dependency for scripts/editorial_qc.py (WARN-only AI-writing signal)",
+  "license": "MIT",
+  "dependencies": {
+    "avoid-ai-writing-detector": "^3.41.0"
+  }
+}
