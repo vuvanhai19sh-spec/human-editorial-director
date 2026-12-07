@@ -41,6 +41,14 @@ git clone <this-repo-url> human-editorial-director
 python human-editorial-director/scripts/editorial_qc.py --script my_script.md --no-node
 ```
 
+### Other AI products (ChatGPT, Gemini, Cursor, Codex, Copilot, ...)
+
+- **Chat AIs:** paste [`PROMPT.md`](PROMPT.md) into the custom instructions. For the measured QC, also upload `scripts/*.py`.
+- **Coding agents:** they read [`AGENTS.md`](AGENTS.md).
+- **Claude.ai Skills:** upload `human-editorial-director.zip` from [Releases](../../releases).
+
+[docs/USE_WITH_OTHER_AI.md](docs/USE_WITH_OTHER_AI.md) has the step-by-step for each product.
+
 ## Quick start
 
 ```bash
@@ -130,6 +138,13 @@ Sau đó nhờ Claude "humanize / biên tập lại lời dẫn này". Skill t�
 - không đọc lại những gì hình đã hiện;
 - cấm các câu sáo;
 - thẻ giọng `⏸ {slow} {fast}`.
+
+**Dùng với AI khác:**
+- ChatGPT, Gemini, Claude Projects: dán `PROMPT.md` vào phần hướng dẫn.
+- Cursor, Codex, Copilot: các công cụ này tự đọc `AGENTS.md`.
+- Claude.ai: tải file zip ở mục Releases rồi upload vào Skills.
+
+Chi tiết từng sản phẩm xem `docs/USE_WITH_OTHER_AI.md`.
 
 **Chấm một kịch bản:**
 
